@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [ESP32-LCD.PrjPcb]
+   Generated File[ESP_LCD-RoundHoles.TXT]
+   Generated File[ESP_LCD-SlotHoles.TXT]
+   Generated File[ESP_LCD.LDP]
+   Generated File[ESP_LCD.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 6:00:53 PM On 4/7/2026
